@@ -1,6 +1,6 @@
 # Hi, I'm Subhadip 
 
-### B.Tech CSE (AI/ML) Student | Python Developer | Aspiring AI Engineer
+### B.Tech CSE (AI/ML) Student | Python Developer | Exploring Machine Learning
 
 I'm a Computer Science student passionate about building practical applications, exploring Machine Learning, and turning ideas into working software.
 
